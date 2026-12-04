@@ -1,1 +1,8 @@
-{"version": "2.2", "download_url": "https://github.com/shopaccfb/upload-pro-releases/releases/download/v2.2/fvu.zip", "sha256": "aba57b604c0d067045882bc8490e6e0df16c03d464b963e2495da87e6960aeb5", "signature": "lXfI1f2K2kxqFi8tUUgzjD52sTWzdLAnNUnzetHgBNAvCXwr4jD++youjB2OUCkWiftOpSdeua2jufbEv8WTDQ=="}
+version:
+"2.3"
+download_url:
+"https://github.com/shopaccfb/upload-pro-releases/releases/download/v2.3/fvu.zip"
+sha256:
+"42d851f47c3c4dd6df53e83299f01850e4e68049172816489a6ace5d9aa42e13"
+signature:
+"KPsHhUaxknIW6pMmBTcS1SFn71i0SYl78RiOEgg9Ml2+VUqhrPsl4cL7+NT4s2Z+ePp0h1Y2J6xgqOpBAgt/CQ=="
